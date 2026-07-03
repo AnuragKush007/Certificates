@@ -1,0 +1,1 @@
+This repository contains a curated collection of my professional certifications and completed courses in Data Analytics, SQL, Python, Power BI, Tableau, Advanced Excel, and Artificial Intelligence. These certifications complement my practical experience and projects in data cleaning, exploratory data analysis, visualization, dashboard development, and data-driven problem-solving.
